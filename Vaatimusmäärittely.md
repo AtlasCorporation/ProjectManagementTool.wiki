@@ -4,12 +4,17 @@ ProjectManagementToolin tarkoitus on toimia kuten sen nimi antaa ymmärtää, el
 
 # Teknologiat
 
-ProjectManagementTool toteutetaan ASP.NET pohjalle ja siinä pyritään käyttämään kolmikerrosarkkitehtuuria. Työkalun tueksi rakennetaan MySQL tietokanta, joka pitää sisällään työtunnit ja tunnukset. Työkalun hallinnoitujen projektien commit-feedit ja dokumentit näytetään githubin apin avulla livenä.
+ProjectManagementTool toteutetaan ASP.NET pohjalle ja siinä pyritään käyttämään kolmikerrosarkkitehtuuria. Työkalun tueksi rakennetaan MySQL tietokanta, joka pitää sisällään hallinnointijärjestelmän tunnukset, hallinnoitavien projektien työtuntimäärät. Työkalun hallinnoitujen projektien commit-feedit ja dokumentit näytetään githubin apin avulla livenä sivulla.
 
 # Prioriteetit ja ominaisuudet
 
 |Prioriteetti |	Ominaisuus|
 |:----:|:----:|
 |1|	GANTT-työkalu|
-|1|     Commit-rajapinta|
-|1|     Dokumentaatio-rajapinta|
+|1|     Committien live feed|
+|1|     Dokumentaatio live feed|
+|1|     Tunnusten tallentaminen tietokantaan|
+|1|     Työtuntien tallentaminen tietokantaan|
+
+# Kaaviot
+TBA
