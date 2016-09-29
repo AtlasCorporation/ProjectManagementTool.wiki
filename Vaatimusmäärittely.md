@@ -17,4 +17,6 @@ ProjectManagementTool toteutetaan ASP.NET pohjalle ja siinä pyritään käyttä
 |1|     Työtuntien tallentaminen tietokantaan|
 
 # Kaaviot
-TBA
+
+## Käyttötapauskaavio
+![](http://imgur.com/TMR3O8q)
