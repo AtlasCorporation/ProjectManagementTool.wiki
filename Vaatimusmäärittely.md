@@ -14,10 +14,10 @@ ProjectManagementTool toteutetaan ASP.NET pohjalle ja siinä pyritään käyttä
 |1|     Committien live feed|
 |1|     Dokumentaatio live feed|
 |1|     Tietokannan pystytys|
-|0|     Autentikointi|
-|0|     UI:n muotoilu käyttäjäystävälliseksi|
-|0|     Tunnusten tallentaminen tietokantaan|
-|0|     Työtuntien tallentaminen tietokantaan|
+|2|     Autentikointi|
+|2|     Tunnusten tallentaminen tietokantaan|
+|2|     Työtuntien tallentaminen tietokantaan|
+|3|     UI:n muotoilu käyttäjäystävälliseksi|
 
 # Kaaviot
 
