@@ -19,4 +19,4 @@ ProjectManagementTool toteutetaan ASP.NET pohjalle ja siinä pyritään käyttä
 # Kaaviot
 
 ## Käyttötapauskaavio
-![](http://imgur.com/TMR3O8q)
+![](http://i.imgur.com/TMR3O8q.png)
