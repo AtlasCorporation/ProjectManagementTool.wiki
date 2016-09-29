@@ -19,7 +19,7 @@ ProjectManagementTool toteutetaan ASP.NET pohjalle ja siinä pyritään käyttä
 # Kaaviot
 
 ## Mockup-hahmotelma
-[Linkki ninjamockiin](http://ninjamock.com/Designer/Workplace/3720125/Mainscreen)
+[Linkki ninjamockiin](http://ninjamock.com/s/NWXWF)
 
 ## Käyttötapauskaavio
 ![](http://i.imgur.com/TMR3O8q.png)
