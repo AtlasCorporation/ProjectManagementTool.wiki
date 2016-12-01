@@ -41,7 +41,8 @@ Tietokannan luontilauseet, sekä insertit löytyvät projektin juuresta kansiost
 
 [AtlasDatabase](https://github.com/AtlasCorporation/ProjectManagementTool/tree/master/AtlasDatabase)
 
-![](https://github.com/AtlasCorporation/ProjectManagementTool/tree/master/Pictures/Atlast_ER.png)
+#### ER-Kaavio tietokannasta
+![](https://github.com/AtlasCorporation/ProjectManagementTool/blob/master/Pictures/Atlast_ER.png)
 
 ## 5. Tiedossa olevat ongelmat ja bugit sekä jatkokehitysideat
 
