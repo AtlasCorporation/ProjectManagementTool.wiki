@@ -1,10 +1,9 @@
 ## 1. Asennuksessa huomioitavaa
 
 - Tietokannan lisääminen
-- Seuraavien pakettien lisääminen:
+- Seuraavien nuget-pakettien lisääminen:
     - MarkedNet
-    - Ganttchart?!?!? mikä?????
-    - Piechart ?!?!??! mikä????
+    - DHTMLX Gantt
     - Oktokit
 
 ## 2. Tietoa ohjelmasta
@@ -22,12 +21,11 @@ ProjectManagementToolin tarkoitus on toimia kuten sen nimi antaa ymmärtää, el
 
 - ####Ohi / Yli alkuperäis vaatimusten
     - Sisäänrakennettu markdown dokumenttien kirjoittaminen
-    - Pie-Chart
 
 - ####Toteutumatta jääneet vaatimukset
     - Githubin dokumentaation live feedi
 
-- ####Ei toiminnalliset vaatimukset
+- ####Toteutuneet ei-toiminnalliset vaatimukset
     - Skaalautuvuus
     - Tietoturva
     - Käytettävyys
@@ -53,11 +51,12 @@ Tietokannan luontilauseet, sekä insertit löytyvät projektin juuresta kansiost
     - Oktokitin käyttöä
     - MarkedNetin käyttöä
     - Gantt chart työkalun käyttöä
-    - Pie chart työkalun käyttöä
+    - Chart-kontrollin käyttöä
 
 - ####Haasteita
     - Tietokannan rakenteen muotoilu
     - Gantt-chartin piirtäminen
+    - Tietokannan datan parsinta käyttöliittymälle
 
 ## 7. Tekijät, vastuiden ja työmäärän jakautuminen
 
