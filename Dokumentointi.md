@@ -1,26 +1,37 @@
-## 1. Asennus
+## 1. Asennuksessa huomioitavaa
 
-- mitä asioita tehtävä ja huomioitava asennuksessa
-- käytetyt=tarvittavat .NET Frameworkin ulkopuoliset kirjastot tai kilkkeet
-- konfiguroitavat asiat
+- Tietokannan lisääminen
+- Seuraavien pakettien lisääminen:
+    - MarkedNet
+    - Ganttchart?!?!? mikä?????
+    - Piechart ?!?!??! mikä????
+    - Oktokit
 
-## 2. Tietoa ohjelmasta (mitä tekee, miksi etc)
+## 2. Tietoa ohjelmasta
 
-- Toteutuneet vaatimukset
-    - GANTT-Työkalu
+ProjectManagementToolin tarkoitus on toimia kuten sen nimi antaa ymmärtää, eli se on työkalu projektinhallintaan. Sen avulla voidaan tarkkailla työn etenemistä, työtunteja ja kustannusarvioita. Hallintatyökalu tulee jokaisen sen suunnittelijan portfolion liitteeksi, jossa ohjelmoijan projektien etenemistä voidaan tarkastella.
+
+- ####Toteutuneet vaatimukset
+    - GANTT-Chart
     - Committien live feedi githubista
-    - Tietokannan pystytys
+    - MySQL Tietokannan pystytys
     - Tunnusten tallentaminen tietokantaan
     - Työtuntien tallentaminen tietokantaan
     - UI tehty käyttäjäystävälliseksi
+    - Autentikointi
 
-- Ohi / Yli alkuperäis vaatimusten
+- ####Ohi / Yli alkuperäis vaatimusten
     - Sisäänrakennettu markdown dokumenttien kirjoittaminen
-    - 
+    - Pie-Chart
 
-- listaa toteuttamatta jääneet toiminnalliset vaatimukset
-- listaa toiminnallisuus joka toteuttiin ohi/yli alkuperäisten vaatimusten
-- listaa ei-toiminnalliset vaatimukset sekä mahdolliset reunaehdot/rajoitukset
+- ####Toteutumatta jääneet vaatimukset
+    - Githubin dokumentaation live feedi
+
+- ####Ei toiminnalliset vaatimukset
+    - Skaalautuvuus
+    - Tietoturva
+    - Käytettävyys
+    - Ylläpidettävyys
 
 ## 3. Kuvaruutukaappaukset tärkeimmistä käyttöliittymistä + lyhyet käyttöohjeet jollei "ilmiselvää"
 
@@ -30,12 +41,45 @@ Tietokannan luontilauseet, sekä insertit löytyvät projektin juuresta kansiost
 
 [AtlasDatabase](https://github.com/AtlasCorporation/ProjectManagementTool/tree/master/AtlasDatabase)
 
-- kuvaukset tietokannoista ml. tietokanta-kaavio 
-- laita tarvittaessa mukaan tietokannan luontiskriptit ja testidatan lisäysskriptit
-- Huomioitavaa käytössä
+![](https://github.com/AtlasCorporation/ProjectManagementTool/tree/master/Pictures/Atlast_ER.png)
 
 ## 5. Tiedossa olevat ongelmat ja bugit sekä jatkokehitysideat
 
 ## 6. Mitä opittu, mitkä olivat suurimmat haasteet, mitä kannattaisi tutkia/opiskella lisää jne
 
-## 7. Tekijät, vastuiden ja työmäärän jakautuminen sekä tekijöiden perusteltu ehdotus arvosanaksi
+- ####Mitä opittu?
+    - Tietoturvaa (XSS ja SQL injection)
+    - Oktokitin käyttöä
+    - MarkedNetin käyttöä
+    - Gantt chart työkalun käyttöä
+    - Pie chart työkalun käyttöä
+
+- ####Haasteita
+    - Tietokannan rakenteen muotoilu
+    - Gantt-chartin piirtäminen
+
+## 7. Tekijät, vastuiden ja työmäärän jakautuminen
+
+    - Olli Nissinen
+    - Aleksi Vuorela
+    - Janne Möttölä
+
+Ryhmän yhteistyö toimi hyvin ja pielestämme projekti on riittävän kattava sekä monipuolinen kiitettävään arvosanaan. Varsinkin kun huomioidaan osa-alueiden monipuolisuus ja määrä. Osa-alueet saimme jaettua hyvin ryhmän kesken.
+
+## Työtunti jakauma
+|Työtehtävä| Olli | Aleksi | Janne |
+|:---:|:---:|:---:|:---:|
+| Tietokanta | 12h |||
+| Gantt Chart | 0h|||
+| Pie Chart | 0h |||
+| UI | 2h |||
+| Tietoturva | 4h |||
+| Kirjautuminen / Rekisteröinti | 2h |||
+| Github commit feedin luku | 0h |||
+| Suunnittelu | 6h |||
+| Dokumentointi | 5h |||
+| Integrointi | 3h |||
+| Dokumentin kirjoitus työkalu | 6h |||
+| Autentikointi | 0h |||
+| Yht. | 40h |||
+
