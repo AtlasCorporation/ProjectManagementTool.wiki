@@ -79,7 +79,7 @@ Ryhmän yhteistyö toimi hyvin ja pielestämme projekti on riittävän kattava s
 | Suunnittelu | 6h |||
 | Dokumentointi | 5h |||
 | Integrointi | 3h |||
-| Dokumentin kirjoitus työkalu | 6h |||
+| Dokumentin kirjoitus työkalu | 9h |||
 | Autentikointi | 0h |||
-| Yht. | 40h |||
+| Yht. | 43h |||
 
