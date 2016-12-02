@@ -50,17 +50,26 @@ Tietokannan luontilauseet, sekä insertit löytyvät projektin juuresta kansiost
 
 ## 5. Tiedossa olevat ongelmat ja bugit sekä jatkokehitysideat
 
+**Ongelmat ja bugit**
+
+Onko tiedossa mitään?
+
+**Jatkokehitysideat**
+
+1. Trellon tyylinen Kanban-lauta:
+  * taskeja voidaan laittaa muistilapuille ja kiinnittää niihin käyttäjiä
+  * muistilappujen liikuttelu kategorioiden "To Do", "Doing" ja "Done" välillä
+
 ## 6. Mitä opittu, mitkä olivat suurimmat haasteet, mitä kannattaisi tutkia/opiskella lisää jne
 
 - ####Mitä opittu?
     - Tietoturvaa (XSS ja SQL injection)
-    - Octokitin käyttöä
+    - Octokitin/Github APIn käyttöä + asynkronisuus
     - MarkedNetin käyttöä
     - Gantt chart työkalun käyttöä
     - Chart-kontrollin käyttöä
-    - CRUD-toimintojen toteuttaminen EntityFrameworkilla
+    - CRUD-toimintojen toteuttaminen EntityFrameworkilla Mysqliin
     - Autentikoinnin ja authorisoinnin toteuttaminen
-    - Asynkronisuus
     - Bootstrapin käyttöä
 
 - ####Haasteita
@@ -82,7 +91,7 @@ Ryhmän yhteistyö toimi hyvin ja mielestämme projekti on riittävän kattava s
 | Tietokanta | 12h | 0h ||
 | Gantt Chart | 0h| 0h ||
 | Pie Chart | 0h | 0h ||
-| Projektien CRUD-toiminnot | 0h | 14h ||
+| Projektien CRUD-toiminnot | 0h | 12h ||
 | UI | 2h | 9h ||
 | Tietoturva | 4h | 0h ||
 | Kirjautuminen / Rekisteröinti | 2h | 0h ||
@@ -91,6 +100,6 @@ Ryhmän yhteistyö toimi hyvin ja mielestämme projekti on riittävän kattava s
 | Dokumentointi | 5h | 1h ||
 | Integrointi | 3h | 3h ||
 | Dokumentin kirjoitus työkalu | 9h | 4h ||
-| Autentikointi / authorisointi | 0h | 8h ||
+| Autentikointi / authorisointi | 0h | 10h ||
 | Yht. | 43h | 50h ||
 
