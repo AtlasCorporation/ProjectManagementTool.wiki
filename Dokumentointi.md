@@ -86,21 +86,21 @@ Onko tiedossa mitään?
 Ryhmän yhteistyö toimi hyvin ja mielestämme projekti on riittävän kattava sekä monipuolinen kiitettävään arvosanaan. Varsinkin kun huomioidaan osa-alueiden monipuolisuus ja määrä. Osa-alueet saimme jaettua hyvin ryhmän kesken.
 
 ## Työtunti jakauma
-|Työtehtävä| Olli | [Aleksi](https://github.com/AtlasCorporation/ProjectManagementTool/blob/Aleksi/README.md) | Janne |
+|Työtehtävä| Olli | [Aleksi](https://github.com/AtlasCorporation/ProjectManagementTool/blob/Aleksi/README.md) | [Janne](https://github.com/AtlasCorporation/ProjectManagementTool/blob/Janne/README.md) |
 |:---:|:---:|:---:|:---:|
-| Tietokanta | 12h | 0h ||
-| Gantt Chart | 0h| 0h ||
-| Pie Chart | 0h | 0h ||
-| Projektien CRUD-toiminnot | 0h | 12h ||
-| UI | 2h | 9h ||
-| Tietoturva | 4h | 0h ||
-| Kirjautuminen / Rekisteröinti | 2h | 0h ||
-| Github API | 0h | 5h ||
-| Suunnittelu | 6h | 6h ||
-| Dokumentointi | 5h | 1h ||
-| Integrointi | 3h | 3h ||
-| Dokumentin kirjoitus työkalu | 9h | 4h ||
-| Autentikointi / authorisointi | 0h | 10h ||
-| Testaus | 2h | 0h | |
-| Yht. | 45h | 50h ||
+| Tietokanta | 12h | 0h | 5h |
+| Gantt Chart | 0h| 0h | 15h |
+| Pie Chart | 0h | 0h | 18h |
+| Projektien CRUD-toiminnot | 0h | 12h |  |
+| UI | 2h | 9h | 8h |
+| Tietoturva | 4h | 0h | 0h |
+| Kirjautuminen / Rekisteröinti | 2h | 0h | 0h |
+| Github API | 0h | 5h | 0h |
+| Suunnittelu | 6h | 6h | 6h |
+| Dokumentointi | 5h | 1h | 1h |
+| Integrointi | 3h | 3h | 3h |
+| Dokumentin kirjoitus työkalu | 9h | 4h | 0h |
+| Autentikointi / authorisointi | 0h | 10h | 1h |
+| Testaus | 2h | 0h | 2h |
+| Yht. | 45h | 50h | 71h |
 
