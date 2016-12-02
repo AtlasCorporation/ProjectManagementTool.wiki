@@ -101,5 +101,6 @@ Ryhmän yhteistyö toimi hyvin ja mielestämme projekti on riittävän kattava s
 | Integrointi | 3h | 3h ||
 | Dokumentin kirjoitus työkalu | 9h | 4h ||
 | Autentikointi / authorisointi | 0h | 10h ||
-| Yht. | 43h | 50h ||
+| Testaus | 2h | 0h | |
+| Yht. | 45h | 50h ||
 
