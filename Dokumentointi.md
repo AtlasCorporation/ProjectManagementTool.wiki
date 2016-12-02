@@ -1,10 +1,10 @@
 ## 1. Asennuksessa huomioitavaa
 
 - Tietokannan lisääminen
-- Seuraavien nuget-pakettien lisääminen:
+- Seuraavien NuGet-pakettien lisääminen:
     - MarkedNet
     - DHTMLX Gantt
-    - Oktokit
+    - Octokit
 
 ## 2. Tietoa ohjelmasta
 
@@ -12,7 +12,8 @@ ProjectManagementToolin tarkoitus on toimia kuten sen nimi antaa ymmärtää, el
 
 - ####Toteutuneet vaatimukset
     - GANTT-Chart
-    - Committien live feedi githubista
+    - CRUD-toiminnot projekteille
+    - Githubin API:sta kamaa (commit feedi, käytetyt koodikielet, käyttäjän repot)
     - MySQL Tietokannan pystytys
     - Tunnusten tallentaminen tietokantaan
     - Työtuntien tallentaminen tietokantaan
@@ -21,15 +22,20 @@ ProjectManagementToolin tarkoitus on toimia kuten sen nimi antaa ymmärtää, el
 
 - ####Ohi / Yli alkuperäis vaatimusten
     - Sisäänrakennettu markdown dokumenttien kirjoittaminen
+    - Käyttäjien authorisointi roolien perusteella
+    - Muiden käyttäjien lisääminen omaan projektiin
+    - Public/private projektit
+    - Responsiivisuus (Bootstrap)
 
 - ####Toteutumatta jääneet vaatimukset
-    - Githubin dokumentaation live feedi
+    - Dokumenttien hakeminen Githubin wikistä (API:n kautta ei ollut mahdollista päästä wikiin käsiksi)
 
 - ####Toteutuneet ei-toiminnalliset vaatimukset
     - Skaalautuvuus
     - Tietoturva
     - Käytettävyys
     - Ylläpidettävyys
+    - Integroitavuus
 
 ## 3. Kuvaruutukaappaukset tärkeimmistä käyttöliittymistä + lyhyet käyttöohjeet jollei "ilmiselvää"
 
@@ -48,10 +54,14 @@ Tietokannan luontilauseet, sekä insertit löytyvät projektin juuresta kansiost
 
 - ####Mitä opittu?
     - Tietoturvaa (XSS ja SQL injection)
-    - Oktokitin käyttöä
+    - Octokitin käyttöä
     - MarkedNetin käyttöä
     - Gantt chart työkalun käyttöä
     - Chart-kontrollin käyttöä
+    - CRUD-toimintojen toteuttaminen EntityFrameworkilla
+    - Autentikoinnin ja authorisoinnin toteuttaminen
+    - Asynkronisuus
+    - Bootstrapin käyttöä
 
 - ####Haasteita
     - Tietokannan rakenteen muotoilu
@@ -64,22 +74,23 @@ Tietokannan luontilauseet, sekä insertit löytyvät projektin juuresta kansiost
     - Aleksi Vuorela
     - Janne Möttölä
 
-Ryhmän yhteistyö toimi hyvin ja pielestämme projekti on riittävän kattava sekä monipuolinen kiitettävään arvosanaan. Varsinkin kun huomioidaan osa-alueiden monipuolisuus ja määrä. Osa-alueet saimme jaettua hyvin ryhmän kesken.
+Ryhmän yhteistyö toimi hyvin ja mielestämme projekti on riittävän kattava sekä monipuolinen kiitettävään arvosanaan. Varsinkin kun huomioidaan osa-alueiden monipuolisuus ja määrä. Osa-alueet saimme jaettua hyvin ryhmän kesken.
 
 ## Työtunti jakauma
-|Työtehtävä| Olli | Aleksi | Janne |
+|Työtehtävä| Olli | [Aleksi](https://github.com/AtlasCorporation/ProjectManagementTool/blob/Aleksi/README.md) | Janne |
 |:---:|:---:|:---:|:---:|
-| Tietokanta | 12h |||
-| Gantt Chart | 0h|||
-| Pie Chart | 0h |||
-| UI | 2h |||
-| Tietoturva | 4h |||
-| Kirjautuminen / Rekisteröinti | 2h |||
-| Github commit feedin luku | 0h |||
-| Suunnittelu | 6h |||
-| Dokumentointi | 5h |||
-| Integrointi | 3h |||
-| Dokumentin kirjoitus työkalu | 9h |||
-| Autentikointi | 0h |||
-| Yht. | 43h |||
+| Tietokanta | 12h | 0h ||
+| Gantt Chart | 0h| 0h ||
+| Pie Chart | 0h | 0h ||
+| Projektien CRUD-toiminnot | 0h | 14h ||
+| UI | 2h | 9h ||
+| Tietoturva | 4h | 0h ||
+| Kirjautuminen / Rekisteröinti | 2h | 0h ||
+| Github API | 0h | 5h ||
+| Suunnittelu | 6h | 6h ||
+| Dokumentointi | 5h | 1h ||
+| Integrointi | 3h | 3h ||
+| Dokumentin kirjoitus työkalu | 9h | 4h ||
+| Autentikointi / authorisointi | 0h | 8h ||
+| Yht. | 43h | 50h ||
 
