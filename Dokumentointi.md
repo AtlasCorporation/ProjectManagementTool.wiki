@@ -90,8 +90,8 @@ Ryhmän yhteistyö toimi hyvin ja mielestämme projekti on riittävän kattava s
 |:---:|:---:|:---:|:---:|
 | Tietokanta | 12h | 0h | 5h |
 | Gantt Chart | 0h| 0h | 15h |
-| Pie Chart | 0h | 0h | 18h |
-| Projektien CRUD-toiminnot | 0h | 12h |  |
+| Pie Chart | 0h | 0h | 15h |
+| Projektien CRUD-toiminnot | 0h | 12h | 3h  |
 | UI | 2h | 9h | 8h |
 | Tietoturva | 4h | 0h | 0h |
 | Kirjautuminen / Rekisteröinti | 2h | 0h | 0h |
