@@ -52,7 +52,7 @@ Tietokannan luontilauseet, sekä insertit löytyvät projektin juuresta kansiost
 
 **Ongelmat ja bugit**
 
-Onko tiedossa mitään?
+Työn manageroimisessa (Manage work) layoutin sijoittelu rakoilee jos tehtäväpuun laajentaa liian suureksi.
 
 **Jatkokehitysideat**
 
