@@ -39,6 +39,18 @@ ProjectManagementToolin tarkoitus on toimia kuten sen nimi antaa ymmärtää, el
 
 ## 3. Kuvaruutukaappaukset tärkeimmistä käyttöliittymistä + lyhyet käyttöohjeet jollei "ilmiselvää"
 
+###Piechart ja commitit
+![](https://github.com/AtlasCorporation/ProjectManagementTool/blob/master/Pictures/commits.png)
+
+###Gantt-Chart
+![](https://github.com/AtlasCorporation/ProjectManagementTool/blob/master/Pictures/gantt_chart.png)
+
+###Projektin asetukset
+![](https://github.com/AtlasCorporation/ProjectManagementTool/blob/master/Pictures/settings.png)
+
+###Markdown dokumentaatio
+![](https://github.com/AtlasCorporation/ProjectManagementTool/blob/master/Pictures/markdown.png)
+
 ## 4. Ohjelman tarvitsemat /mukana tulevat tiedostot/tietokannat
 
 Tietokannan luontilauseet, sekä insertit löytyvät projektin juuresta kansiosta AtlasDatabase tai linkistä:
@@ -46,7 +58,7 @@ Tietokannan luontilauseet, sekä insertit löytyvät projektin juuresta kansiost
 [AtlasDatabase](https://github.com/AtlasCorporation/ProjectManagementTool/tree/master/AtlasDatabase)
 
 #### ER-Kaavio tietokannasta
-![](https://github.com/AtlasCorporation/ProjectManagementTool/blob/master/Pictures/Atlast_ER.png)
+![](https://github.com/AtlasCorporation/ProjectManagementTool/blob/master/Pictures/Atlas_ER.png)
 
 ## 5. Tiedossa olevat ongelmat ja bugit sekä jatkokehitysideat
 
@@ -92,7 +104,7 @@ Ryhmän yhteistyö toimi hyvin ja mielestämme projekti on riittävän kattava s
 | Gantt Chart | 0h| 0h | 15h |
 | Pie Chart | 0h | 0h | 15h |
 | Projektien CRUD-toiminnot | 0h | 12h | 3h  |
-| UI | 2h | 9h | 8h |
+| UI | 4h | 9h | 8h |
 | Tietoturva | 4h | 0h | 0h |
 | Kirjautuminen / Rekisteröinti | 2h | 0h | 0h |
 | Github API | 0h | 5h | 0h |
@@ -102,5 +114,5 @@ Ryhmän yhteistyö toimi hyvin ja mielestämme projekti on riittävän kattava s
 | Dokumentin kirjoitus työkalu | 9h | 4h | 0h |
 | Autentikointi / authorisointi | 0h | 10h | 1h |
 | Testaus | 2h | 0h | 2h |
-| Yht. | 45h | 50h | 71h |
+| Yht. | 47h | 50h | 71h |
 
