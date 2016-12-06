@@ -8,7 +8,7 @@
 
 ## 2. Tietoa ohjelmasta
 
-ProjectManagementToolin tarkoitus on toimia kuten sen nimi antaa ymmärtää, eli se on työkalu projektinhallintaan. Sen avulla voidaan tarkkailla työn etenemistä, työtunteja ja kustannusarvioita. Hallintatyökalu tulee jokaisen sen suunnittelijan portfolion liitteeksi, jossa ohjelmoijan projektien etenemistä voidaan tarkastella. Kyseinen työkalu noudattaa kolmikerros-arkkitehtuuria.
+Atlas - ProjectManagementToolin tarkoitus on toimia kuten sen nimi antaa ymmärtää, eli se on työkalu projektinhallintaan. Sen avulla voidaan tarkkailla työn etenemistä, työtunteja ja sitä kautta kustannusarvioita. Hallintatyökalu tulee jokaisen sen suunnittelijan portfolion liitteeksi, jossa ohjelmoijan projektien etenemistä voidaan tarkastella. Työkalu noudattaa kolmikerros-arkkitehtuuria.
 
 - ####Toteutuneet vaatimukset
     - GANTT-Chart
@@ -16,6 +16,7 @@ ProjectManagementToolin tarkoitus on toimia kuten sen nimi antaa ymmärtää, el
     - Githubin API:sta kamaa (commit feedi, käytetyt koodikielet, käyttäjän repot)
     - MySQL Tietokannan pystytys
     - Tunnusten tallentaminen tietokantaan
+    - Salasanoje hashaaminen
     - Työtuntien tallentaminen tietokantaan
     - UI tehty käyttäjäystävälliseksi
     - Autentikointi
@@ -23,6 +24,7 @@ ProjectManagementToolin tarkoitus on toimia kuten sen nimi antaa ymmärtää, el
 - ####Ohi / Yli alkuperäis vaatimusten
     - Sisäänrakennettu markdown dokumenttien kirjoittaminen
     - Käyttäjien authorisointi roolien perusteella
+    - Syötteentarkistukset
     - Muiden käyttäjien lisääminen omaan projektiin
     - Public/private projektit
     - Responsiivisuus (Bootstrap)
