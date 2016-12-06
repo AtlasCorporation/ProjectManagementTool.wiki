@@ -94,6 +94,10 @@ Gantt-chart tuotti hankaluuksia useammassakin tapauksessa. Yksikään löydetty 
 
 Tietokannan datan parsinta käyttöliittymälle oli myös ongelmallista. Datan haku vaati rekursiivisia queryja kantaan jotka yhdistettin unionilla yhdeksi kokonaiseksi listaksi, joka oli itsessään jo hankala hahmottaa. Koska tietokannassa on määritelty, että yhdellä tehtävällä voi olla monta toteumaa, niin sen seurauksena syntyi yksilöintiongelma Gantt-chartille. Usealle tehtävälle jäi sama id tietokannan rakenteesta johtuen, jolloinka Ganttin kyky esittää dataa mureni. Ratkaisuna ongelmaan tehtiin tilapäis-identiteetit jokaiselle tehtävälle esitysvaiheeseen ja vältettiin näin konfliktit.
 
+#### Mitä kannattaisi opiskella lisää?
+
+Mitään selkeää puuttuvaa osaamisaluetta ei projektin alueista ilmennyt, jota täytyisi kehittää jotta sitä osattaisiin hyödyntää. Kuitenkin .NET:ssä on vielä paljon asioita jotka eivät ole tuttuja, kuten MVC, jotka aiotaan ottaa myöhemmin haltuun. Vastauksena kysymykseen; kaikkea kannattaa opiskella lisää.
+
 ## 7. Tekijät, vastuiden ja työmäärän jakautuminen
 
     - Olli Nissinen
