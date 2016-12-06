@@ -77,7 +77,7 @@ Kaikki löydetyt ongelmat ja bugit on korjattu.
 
 ## 6. Mitä opittu, mitkä olivat suurimmat haasteet, mitä kannattaisi tutkia/opiskella lisää jne
 
-- ####Mitä opittu?
+####Mitä opittu?
     - Tietoturvaa (XSS ja SQL injection)
     - Octokitin/Github APIn käyttöä + asynkronisuus
     - MarkedNetin käyttöä
