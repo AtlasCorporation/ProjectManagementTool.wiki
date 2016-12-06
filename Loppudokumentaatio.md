@@ -87,10 +87,12 @@ Kaikki löydetyt ongelmat ja bugit on korjattu.
     - Autentikoinnin ja authorisoinnin toteuttaminen
     - Bootstrapin käyttöä
 
-- ####Haasteita
-    - Tietokannan rakenteen muotoilu
-    - Gantt-chartin piirtäminen
-    - Tietokannan datan parsinta käyttöliittymälle
+####Haasteita
+Tietokannan rakenteen muotoilu oli hankala hahmottaa aluksi. Relaatiotietokantoja ei ole suunniteltu hierarkista dataa silmälläpitäen, joten jouduttiin tekemään tutkimustyötä ja opiskelua toivottujen tuloksen saavuttamiseksi tiedon tallentamisessa ja näyttämisessä.
+
+Gantt-chart tuotti hankaluuksia useammassakin tapauksessa. Yksikään löydetty ilmaisversio Gantt-charteista ei kykene liittämään useita palkkeja samalle riville, jonka seurauksena jokainen merkintä tehdystä työstä lisää oman rivinsä ganttiin. Toivotunlaista toiminnallisuutta ei lähdetty itse kehittämään, sillä siinä olisi ollut työtunteja omaksi harjoitustyökseen. Gantt-kartan rivien suhteet menivät myös rikki, jos lapsen vanhemmalle riville oli merkitty pituus ja alkupäivämäärä. Jotta kartasta saatiin selkeän näköinen, suoritettiin parsinta kannasta haetuille tehtäville niin että vain hierarkian alimmille lapsille määritetään kesto ja alkamispäivämäärä. Näin vanhempien pituus määräytyy lastensa pituuden perusteella, jolloinka syntyy selkeä rakenne joka näyttää vanhempien pituudeksi alimpien lasten toteutumiseen kuluneen ajan.
+
+Tietokannan datan parsinta käyttöliittymälle oli myös ongelmallista. Datan haku vaati rekursiivisia queryja kantaan jotka yhdistettin unionilla yhdeksi kokonaiseksi listaksi, joka oli itsessään jo hankala hahmottaa. Koska tietokannassa on määritelty, että yhdellä tehtävällä voi olla monta toteumaa, niin sen seurauksena syntyi yksilöintiongelma Gantt-chartille. Usealle tehtävälle jäi sama id tietokannan rakenteesta johtuen, jolloinka Ganttin kyky esittää dataa mureni. Ratkaisuna ongelmaan tehtiin tilapäis-identiteetit jokaiselle tehtävälle esitysvaiheeseen ja vältettiin näin konfliktit.
 
 ## 7. Tekijät, vastuiden ja työmäärän jakautuminen
 
