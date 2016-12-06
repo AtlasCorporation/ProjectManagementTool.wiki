@@ -51,6 +51,9 @@ ProjectManagementToolin tarkoitus on toimia kuten sen nimi antaa ymmärtää, el
 ###Markdown dokumentaatio
 ![](https://github.com/AtlasCorporation/ProjectManagementTool/blob/master/Pictures/markdown.png)
 
+###Projektin hallinnointi
+![](https://github.com/AtlasCorporation/ProjectManagementTool/blob/master/Pictures/Manage.png)
+
 ## 4. Ohjelman tarvitsemat /mukana tulevat tiedostot/tietokannat
 
 Tietokannan luontilauseet, sekä insertit löytyvät projektin juuresta kansiosta AtlasDatabase tai linkistä:
@@ -64,7 +67,7 @@ Tietokannan luontilauseet, sekä insertit löytyvät projektin juuresta kansiost
 
 **Ongelmat ja bugit**
 
-Työn manageroimisessa (Manage work) layoutin sijoittelu rakoilee jos tehtäväpuun laajentaa liian suureksi.
+Kaikki löydetyt ongelmat ja bugit on korjattu.
 
 **Jatkokehitysideat**
 
@@ -105,7 +108,7 @@ Ryhmän yhteistyö toimi hyvin ja mielestämme projekti on riittävän kattava s
 | Pie Chart | 0h | 0h | 15h |
 | Tehtäväpuu | 0h | 0h | 12h |
 | Projektien CRUD-toiminnot | 0h | 12h | 3h  |
-| UI | 4h | 9h | 8h |
+| UI | 6h | 9h | 8h |
 | Tietoturva | 4h | 0h | 0h |
 | Kirjautuminen / Rekisteröinti | 2h | 0h | 0h |
 | Github API | 0h | 5h | 0h |
@@ -114,6 +117,6 @@ Ryhmän yhteistyö toimi hyvin ja mielestämme projekti on riittävän kattava s
 | Integrointi | 3h | 3h | 3h |
 | Dokumentin kirjoitus työkalu | 9h | 4h | 0h |
 | Autentikointi / authorisointi | 0h | 10h | 1h |
-| Testaus | 2h | 0h | 2h |
-| Yht. | 47h | 50h | 71h |
+| Testaus | 4h | 0h | 2h |
+| Yht. | 51h | 50h | 71h |
 
