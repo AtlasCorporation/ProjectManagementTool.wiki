@@ -62,6 +62,8 @@ Tietokannan luontilauseet, sekä insertit löytyvät projektin juuresta kansiost
 
 [AtlasDatabase](https://github.com/AtlasCorporation/ProjectManagementTool/tree/master/AtlasDatabase)
 
+Ohjelman kehityksessä käytetty MySQL-tietokanta ja sen käyttäjätunnus on toiminnassa siihen saakka että toteutus saadaan arvioitua. Tämän jälkeen molemmat hävitetään.
+
 #### ER-Kaavio tietokannasta
 ![](https://github.com/AtlasCorporation/ProjectManagementTool/blob/master/Pictures/Atlas_ER.png)
 
