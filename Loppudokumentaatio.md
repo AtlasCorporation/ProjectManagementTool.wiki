@@ -69,7 +69,7 @@ Tietokannan luontilauseet, sekä insertit löytyvät projektin juuresta kansiost
 
 **Ongelmat ja bugit**
 
-Kaikki löydetyt ongelmat ja bugit on korjattu.
+Visual studiolla ajaessa uuden projektin dokumentaatiotiedostoon ei voi kirjoittaa, ennen kuin käynnistetään visual studio uudelleen. Ongelma luultavasti johtuu siitä että tiedosto on lukittu visual studion käyttöön, jolloinka Atlas ei voi käyttää sitä. Muuten kaikki löydetyt ongelmat ja bugit on korjattu.
 
 **Jatkokehitysideat**
 
@@ -98,7 +98,10 @@ Tietokannan datan parsinta käyttöliittymälle oli myös ongelmallista. Datan h
 
 #### Mitä kannattaisi opiskella lisää?
 
-Mitään selkeää puuttuvaa osaamisaluetta ei projektin alueista ilmennyt, jota täytyisi kehittää jotta sitä osattaisiin hyödyntää. Kuitenkin .NET:ssä on vielä paljon asioita jotka eivät ole tuttuja, kuten MVC, jotka aiotaan ottaa myöhemmin haltuun. Vastauksena kysymykseen; kaikkea kannattaa opiskella lisää.
+Osalla kehitystiimistä ei vielä ole selvää kuinka .net websivu pystytetään.
+Projektia yritettiin pystyttää Linux-palvelimelle esittelyä varten, jossa ilmeni ongelmia. Dotnet-core ei asentunut oikein, eikä ole vieläkään selvillä miksi. Asiasta tullaan ottamaan selvää, sillä yhden Atlaksen kehittäjän portfoliopalvelimena toimii raspberry pi ja raspbian, joka on debianiin perustuva distro.
+
+Mitään muuta selkeää puuttuvaa osaamisaluetta ei projektin alueista ilmennyt, jota täytyisi kehittää jotta sitä osattaisiin hyödyntää. Kuitenkin .NET:ssä on vielä paljon asioita jotka eivät ole tuttuja, kuten MVC, jotka aiotaan ottaa myöhemmin haltuun. Vastauksena kysymykseen; kaikkea kannattaa opiskella lisää.
 
 ## 7. Tekijät, vastuiden ja työmäärän jakautuminen
 
