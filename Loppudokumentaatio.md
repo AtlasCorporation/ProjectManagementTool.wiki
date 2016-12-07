@@ -117,7 +117,7 @@ Mitään muuta selkeää puuttuvaa osaamisaluetta ei projektin alueista ilmennyt
 Ryhmän yhteistyö toimi hyvin ja mielestämme projekti on riittävän kattava sekä monipuolinen kiitettävään arvosanaan. Varsinkin kun huomioidaan osa-alueiden monipuolisuus ja määrä. Osa-alueet saimme jaettua hyvin ryhmän kesken.
 
 ## Työtunti jakauma
-|Työtehtävä| Olli | [Aleksi](https://github.com/AtlasCorporation/ProjectManagementTool/blob/Aleksi/README.md) | [Janne](https://github.com/AtlasCorporation/ProjectManagementTool/blob/Janne/README.md) |
+|Työtehtävä| [Olli](https://github.com/AtlasCorporation/ProjectManagementTool/blob/Olli/README.md) | [Aleksi](https://github.com/AtlasCorporation/ProjectManagementTool/blob/Aleksi/README.md) | [Janne](https://github.com/AtlasCorporation/ProjectManagementTool/blob/Janne/README.md) |
 |:---:|:---:|:---:|:---:|
 | Tietokanta | 12h | 0h | 5h |
 | Gantt Chart | 0h| 0h | 15h |
