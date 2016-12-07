@@ -1,7 +1,7 @@
 ## 1. Asennuksessa huomioitavaa
 
-- Tietokannan lisääminen
-- Seuraavien NuGet-pakettien lisääminen:
+- Työkalu tarvitsee tietokannan toimiakseen.
+- Seuraavat NuGet-paketit lisättävä, jos ne puuttuvat:
     - MarkedNet
     - DHTMLX Gantt
     - Octokit
@@ -16,13 +16,13 @@ Atlas - ProjectManagementToolin tarkoitus on toimia kuten sen nimi antaa ymmärt
     - Githubin API:sta kamaa (commit feedi, käytetyt koodikielet, käyttäjän repot)
     - MySQL Tietokannan pystytys
     - Tunnusten tallentaminen tietokantaan
-    - Salasanoje hashaaminen
+    - Salasanojen hashaaminen
     - Työtuntien tallentaminen tietokantaan
     - UI tehty käyttäjäystävälliseksi
     - Autentikointi
 
-- ####Ohi / Yli alkuperäis vaatimusten
-    - Sisäänrakennettu markdown dokumenttien kirjoittaminen
+- ####Yli alkuperäisvaatimusten
+    - Sisäänrakennettu markdown dokumenttien kirjoittamiseen
     - Käyttäjien authorisointi roolien perusteella
     - Syötteentarkistukset
     - Muiden käyttäjien lisääminen omaan projektiin
@@ -42,9 +42,11 @@ Atlas - ProjectManagementToolin tarkoitus on toimia kuten sen nimi antaa ymmärt
 ## 3. Kuvaruutukaappaukset tärkeimmistä käyttöliittymistä + lyhyet käyttöohjeet jollei "ilmiselvää"
 
 ###Piechart ja commitit
+Homessa näkyy valitun projektin tietoja, mukaanlukien tehdyn tuntimäärän ja viimeisimmät GitHub-commitit.
 ![](https://github.com/AtlasCorporation/ProjectManagementTool/blob/master/Pictures/commits.png)
 
 ###Gantt-Chart
+Valitun projektin työtunnit gantt-charttiin mallinnettuna.
 ![](https://github.com/AtlasCorporation/ProjectManagementTool/blob/master/Pictures/gantt_chart.png)
 
 ###Projektin asetukset
@@ -54,6 +56,7 @@ Atlas - ProjectManagementToolin tarkoitus on toimia kuten sen nimi antaa ymmärt
 ![](https://github.com/AtlasCorporation/ProjectManagementTool/blob/master/Pictures/markdown.png)
 
 ###Projektin hallinnointi
+Tehtävien ja työtuntien hallintaa sekä tarkastelua.
 ![](https://github.com/AtlasCorporation/ProjectManagementTool/blob/master/Pictures/Manage.png)
 
 ## 4. Ohjelman tarvitsemat /mukana tulevat tiedostot/tietokannat
