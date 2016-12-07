@@ -124,7 +124,7 @@ Ryhmän yhteistyö toimi hyvin ja mielestämme projekti on riittävän kattava s
 | Pie Chart | 0h | 0h | 15h |
 | Tehtäväpuu | 0h | 0h | 12h |
 | Projektien CRUD-toiminnot | 0h | 12h | 3h  |
-| UI | 6h | 9h | 8h |
+| UI | 6h | 14h | 8h |
 | Tietoturva | 4h | 0h | 0h |
 | Kirjautuminen / Rekisteröinti | 2h | 0h | 0h |
 | Github API | 0h | 5h | 0h |
@@ -134,5 +134,5 @@ Ryhmän yhteistyö toimi hyvin ja mielestämme projekti on riittävän kattava s
 | Dokumentin kirjoitus työkalu | 9h | 4h | 0h |
 | Autentikointi / authorisointi | 0h | 10h | 1h |
 | Testaus | 4h | 0h | 2h |
-| Yht. | 51h | 50h | 71h |
+| Yht. | 51h | 55h | 71h |
 
